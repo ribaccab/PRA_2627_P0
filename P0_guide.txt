@@ -1,0 +1,49 @@
+PRACTICE 0 - RoboticArm : WHAT IS IN EACH FILE
+==============================================
+
+FILES
+-----
+RoboticArm.h
+  Declaration of the class: attributes x, y, z (double) and hold (bool),
+  constructor and the list of methods. NO code of the methods here.
+  -> Change it when you ADD or RENAME an attribute or a method.
+
+RoboticArm.cpp
+  Code of every method: constructor, get_x, get_y, get_z, get_hold,
+  grab, release, move.
+  -> Change it when the BEHAVIOUR of a method changes
+     (e.g. what grab() prints or checks, what move() does).
+
+main.cpp
+  Test program: creates the arm "bob", moves it, grabs an object and prints.
+  -> Change it to test new things or call new methods.
+
+Makefile
+  Rules: all, clean, test, RoboticArm.o, main.o, main.
+  -> Change it only if you ADD a new .cpp file (add a rule for its .o and
+     add that .o to the "main:" line).
+
+QUICK GUIDE: "IF THEY ASK ME TO..."
+-----------------------------------
+- Add a new attribute (e.g. speed)      -> RoboticArm.h (declare it),
+                                           RoboticArm.cpp (set it in the constructor
+                                           + add a getter if needed).
+- Add a new method                      -> declare in RoboticArm.h, write the code in
+                                           RoboticArm.cpp, call it in main.cpp.
+- Change what grab()/release() do       -> RoboticArm.cpp
+- Limit the coordinates (e.g. no z < 0) -> RoboticArm.cpp, inside move().
+- Print something different             -> the std::cout lines in RoboticArm.cpp / main.cpp.
+- Add a new class/file                  -> new .h and .cpp + new rules in the Makefile.
+
+HOW TO COMPILE AND RUN
+----------------------
+make          builds the program "main"
+make test     builds and runs it
+make clean    deletes .o files and "main"
+(The lines under each rule in the Makefile must start with a TAB.)
+
+GIT REMINDER
+------------
+git add <files>
+git commit -m "message"
+git push
