@@ -1,10 +1,3 @@
-// ============================================================================
-// main.cpp  --  Test program for RoboticArm
-// ----------------------------------------------------------------------------
-// Creates an arm called "bob", moves it and makes it grab an object,
-// printing information on the screen at each step.
-// ============================================================================
-
 #include <iostream>        // std::cout / std::endl for printing
 #include "RoboticArm.h"    // our class
 
