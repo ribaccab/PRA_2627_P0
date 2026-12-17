@@ -1,10 +1,3 @@
-// ============================================================================
-// RoboticArm.cpp  --  IMPLEMENTATION of the class RoboticArm
-// ----------------------------------------------------------------------------
-// Here is the real code of every method declared in RoboticArm.h.
-// "RoboticArm::" before a function name means "this function belongs to the class".
-// ============================================================================
-
 #include "RoboticArm.h"   // our own header (quotes "" for our files, <> for the standard library)
 #include <iostream>       // std::cout and std::endl, to print messages on the screen
 
