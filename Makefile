@@ -1,13 +1,3 @@
-# ============================================================================
-# Makefile for Practice 0 (RoboticArm)
-# ----------------------------------------------------------------------------
-# A rule looks like:
-#     target: dependencies
-# <TAB>command to build the target
-# The command lines MUST start with a TAB character, not spaces.
-# "make" rebuilds a target only if one of its dependencies has changed.
-# ============================================================================
-
 # Default rule (runs when you just type "make"): build the program "main".
 all: main
 
