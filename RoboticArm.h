@@ -1,13 +1,3 @@
-// ============================================================================
-// RoboticArm.h  --  Header file: DECLARATION of the class RoboticArm
-// ----------------------------------------------------------------------------
-// A header (.h) only says which attributes and methods exist. The real code of
-// the methods is written in RoboticArm.cpp.
-// ============================================================================
-
-// Include guard: the three lines #ifndef / #define / #endif make the compiler
-// read this file only ONCE, even if several files #include it.
-// "rob" is just the name of the guard macro (any unique name works).
 #ifndef rob      // "if the name 'rob' has NOT been defined yet..."
 #define rob      // "...define it now, so next time this file is skipped"
 
